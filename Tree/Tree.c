@@ -4,8 +4,7 @@
 struct Node
 {
   int data;
-  struct Node *left;
-  struct Node *right;
+  struct Node *left,*right;
 };
 
 struct Node *createNode(int data)
